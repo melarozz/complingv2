@@ -28,7 +28,7 @@ class TestDomainOntology(unittest.TestCase):
         # ОБЪЕКТЫ
         cls.pushkin = cls.repo.create_object(cls.author["uri"], "Пушкин", "Поэт")
         cls.esenin = cls.repo.create_object(cls.author["uri"], "Есенин", "Поэт")
-        cls.moldova = cls.repo.create_object(cls.country["uri"], "Румыния", "Страна")
+        cls.romania = cls.repo.create_object(cls.country["uri"], "Румыния", "Страна")
         cls.ryazan = cls.repo.create_object(cls.city["uri"], "Рязань", "Город")
         cls.nazon = cls.repo.create_object(cls.character["uri"], "Назон", "Персонаж")
         cls.onegin = cls.repo.create_object(cls.character["uri"], "Онегин", "Персонаж")
@@ -37,7 +37,7 @@ class TestDomainOntology(unittest.TestCase):
 
         # СВЯЗИ ОБЪЕКТОВ
         cls.repo.create_arc(cls.esenin["uri"], cls.ryazan["uri"], "рождение")
-        cls.repo.create_arc(cls.nazon["uri"], cls.moldova["uri"], "умер в")
+        cls.repo.create_arc(cls.nazon["uri"], cls.romania["uri"], "умер в")
         cls.repo.create_arc(cls.onegin["uri"], cls.genius["uri"], "имеет характеристику")
 
     @classmethod
