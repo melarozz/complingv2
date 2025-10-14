@@ -1,0 +1,7 @@
+/django/csvneo4j.py
+/django/db.sqlite3
+/django/embeddings/output/
+/django/db/migrations/
+/django/.venv/
+/django/db/management/commands/import_texts_csv.py
+/bio_pheno_50_definitions.csv
